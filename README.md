@@ -18,6 +18,14 @@ Open [index.html](index.html) locally to read the guide. The [spell guide](docs/
 
 The [medical research notes](docs/science.html#clinical) describe the participants, methods, and limits of the studies. Each NF-MED entry provides clinical context for a branch. The studies do not test magic. [Traceability data](traceability.csv) includes the links and identifiers for offline analysis.
 
+### Noetic Profiles
+
+[Explore the profiles](docs/profiles.html) to compare 31 conditions and perceptual experiences. Each profile pairs a research finding and its limits with an exercise for fictional characters. No diagnosis predicts magical ability.
+
+Choose a profile in the matrix to compare two spells. For example, [Planning with Words](docs/profiles.html#NF-NP-024) connects aphantasia research to two ways a character can describe a place. Search by profile ID, name, or PubMed ID.
+
+The CSV keeps each spell’s original clinical context separate from its profile links. Join the space-separated `profile_ids` to `id` to read the matching research notes. Each profile’s `related_ids` lists spells, branches, and the paper. The `profile_pmids` column links directly to the paper identifiers.
+
 ### Original reading notes
 
 - [Learn the five branches and laws](docs/rules.md)
