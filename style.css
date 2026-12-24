@@ -117,3 +117,38 @@ nav{flex-wrap:wrap}
 #profiles .hero h1{font-size:clamp(2rem,6vw,3.6rem)}
 #profiles .hero>div{padding-block:2rem}
 @media(max-width:510px){nav{justify-content:center;gap:.25rem}nav a{text-align:center;flex:0 0 31%}#profiles .profile-card{padding:1rem}}
+
+#mechanisms{width:min(94%,74rem);margin:3rem auto;border-top:4px solid #115755;padding:1.2rem 0 3rem}
+#mechanisms h2{margin:.6rem 0}
+#mechanisms>p{max-width:76ch}
+#mechanisms .filters{display:flex;gap:.8rem;align-items:end;flex-wrap:wrap;padding:1rem;background:#e4f2ec;border-radius:12px}
+#mechanisms [hidden]{display:none!important}
+#mechanisms output{display:block;font-weight:600;margin:1rem 0}
+#mechanisms table{width:100%;table-layout:fixed;border-collapse:separate;border-spacing:0;font-size:.9rem}
+#mechanisms th,#mechanisms td{padding:.5rem;overflow-wrap:anywhere}
+#mechanisms thead th{position:sticky;top:0;z-index:1}
+#mechanisms th:first-child{width:25%}
+#mechanisms tbody th{background:#e7eee9;color:#152e46}
+#mechanisms td:last-child:before{content:none}
+#mechanisms tbody td{background:white}
+.me-tag{display:inline-block;font:600 .8rem/1.5 system-ui;padding:.2rem .55rem;border-radius:.35rem;color:#12375c;background:#deeaff}
+.me-human{background:#d4f5e7;color:#0e5144}
+.me-animal{background:#eee3ff;color:#50317a}
+.me-mixed{background:#ffe6c1;color:#693804}
+.me-gap{background:#f0f0ec;color:#494c4e}
+.me-ref{font-size:.78rem;display:block;padding:.3rem 0}
+.me-find{font-size:.98rem;padding:.8rem 0;border-bottom:1px solid #d7dedf}
+.me-find p{margin:.25rem 0}
+.me-find strong{color:#0e5144}
+.me-top{display:flex;align-items:center;flex-wrap:wrap;gap:.5rem}
+.me-guide{font-size:.95rem}
+.me-link{display:inline-block;font-weight:600;margin:.6rem 0}
+#mechanisms code{display:block;font-weight:normal}
+@media(max-width:900px){
+ #mechanisms table,#mechanisms tbody,#mechanisms tr,#mechanisms tbody th:first-child{display:block;width:100%}
+ #mechanisms thead{position:absolute;clip-path:inset(100%);width:1px;overflow:hidden}
+ #mechanisms tr{margin:1rem 0}
+ #mechanisms td{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;justify-content:space-between}
+ #mechanisms td:before,#mechanisms td:last-child:before{content:attr(data-label);font-weight:600}
+ #mechanisms td a.me-ref{flex-basis:100%;padding:0}
+}

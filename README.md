@@ -26,6 +26,16 @@ Choose a profile in the matrix to compare two spells. For example, [Planning wit
 
 The CSV keeps each spell’s original clinical context separate from its profile links. Join the space-separated `profile_ids` to `id` to read the matching research notes. Each profile’s `related_ids` lists spells, branches, and the paper. The `profile_pmids` column links directly to the paper identifiers.
 
+### Comparing brain mechanisms
+
+Open [Research](docs/matrix.html#mechanisms) to compare all 31 profiles. Search by topic, spell ID, finding ID or PubMed number. Filter by mechanism and evidence label. Choose a label to read the finding in context or a PMID to open the research record.
+
+For example, [NF-MX-001-I](docs/profiles.html#NF-MX-001-I) belongs to profile NF-NP-001. The final letter identifies neural inhibition (I), excitation (E), connectivity (C), sensory gating (G) or neuroplasticity (P).
+
+This focused review distinguishes human studies, indirect measurements, animal models, mixed findings and open questions. An open question means the review found insufficient direct evidence. Any paper listed for that question provides context. Spell links are fictional associations.
+
+[Download the 155 findings](mechanisms.csv) or join them to [the full matrix](traceability.csv) using the finding IDs in `mechanism_ids`. Multiple IDs and source URLs in one field are separated by spaces.
+
 ### Original reading notes
 
 - [Learn the five branches and laws](docs/rules.md)
