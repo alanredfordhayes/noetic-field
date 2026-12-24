@@ -1,0 +1,101 @@
+*{box-sizing:border-box}
+body{margin:0;background:#fcf9ef;color:#142947;font:1.12rem/1.65 system-ui,sans-serif}
+header,.hero{background:#112643;color:white}
+nav,article,footer,.hero>div{width:min(90%,48rem);margin:auto}
+nav{display:flex;justify-content:space-between;align-items:center;padding:1rem 0;border-bottom:1px solid #ffffff38}
+nav a{color:#fff;text-decoration:none;padding:.35rem;font-size:1rem;font-weight:600}
+nav a[aria-current],nav a:hover{color:#87f3de;text-decoration:underline;text-underline-offset:.4em}
+.hero>div{display:flex;align-items:center;justify-content:space-between;padding:2.5rem 0;gap:1rem}
+small{color:#87f3de;text-transform:uppercase;letter-spacing:.15em;font-size:.74rem;font-weight:bold}
+h1,h2{font-family:Georgia,serif;line-height:1.12;letter-spacing:-.035em}
+h1{font-size:clamp(2.25rem,6vw,4rem);margin:.3em 0}
+svg{width:32%;flex:none}
+article{padding:1.6rem 0 3rem}
+h2{font-size:clamp(1.65rem,4vw,2.1rem);margin:1.5em 0 .55em;color:#115755}
+a,summary{color:#08529b;text-underline-offset:3px}
+summary{cursor:pointer;font-weight:bold}
+li{margin:.55em 0}
+li::marker{color:#076d67;font-weight:bold}
+details,.question{background:#def4ec;border-left:4px solid #16877e;padding:1em 1.3em;border-radius:0 .65em .65em 0}
+.question{font: bold 1.45rem/1.35 Georgia,serif}
+table{border-collapse:collapse;font-size:1rem}
+td,th{padding:.85rem;text-align:left;vertical-align:top;border-bottom:1px solid #bacfc8}
+th{background:#115755;color:white}
+td:first-child{font-weight:bold;color:#115755}
+footer{border-top:1px solid #bacfc8;padding:1.6em 0 3em;font-weight:bold}
+@media(max-width:620px){
+body{font-size:1rem}
+nav a{font-size:.9rem}
+.hero>div{padding:1.5rem 0;gap:.25rem}
+svg{width:26%}
+table,tbody,tr,td{display:block}
+thead{position:absolute;clip-path:inset(100%)}
+td{padding:.2rem 0;border:none}
+td:last-child{padding-bottom:1em;border-bottom:1px solid #bacfc8}
+td:first-child{padding-top:1em;font-size:1.2rem}
+td:last-child:before{content:"The catch — ";font-weight:bold}
+}
+@media print{header,footer,svg{display:none}.hero,small{background:white;color:#142947}h2{break-after:avoid}}
+
+.id{display:inline-block;font:600 .78rem/1.65 monospace;color:#0a5551;background:#d3f0e6;border-radius:.3rem;letter-spacing:.02em;padding:.08rem .4rem;vertical-align:middle;text-decoration:none;white-space:nowrap}
+h2 .id{display:block;width:fit-content;margin-bottom:.6rem}
+.trace,.sources span,.hint{display:block;font:normal .9rem/1.65 system-ui;color:#425572;margin:.45rem 0;overflow-wrap:anywhere}
+.sources span{padding:.35rem 0}
+.sources{border-left:3px solid #83c4b7;padding-left:1rem}
+.id:hover,.id:focus-visible{background:#ffe19f}
+[id]{scroll-margin-top:1rem}
+:target:not(section){background:#ffedbb;outline:3px solid #e3b14f;outline-offset:3px}
+td:first-child{width:30%}
+@media(max-width:620px){td:first-child{width:auto}}
+
+nav{flex-wrap:wrap}
+#matrix article,#matrix .hero>div{width:min(92%,72rem)}
+#matrix h1{font-size:clamp(2rem,5vw,3.6rem)}
+#matrix article>p{max-width:68ch;margin-top:0}
+#matrix [hidden]{display:none!important}
+#matrix .filters{display:flex;gap:.8rem;align-items:end;flex-wrap:wrap;background:#e4f2ec;padding:1rem;border-radius:12px}
+.filters label{font-size:.86rem;font-weight:650;flex:1 1 11rem;min-width:0}
+.filters label:first-child{flex:2 1 18rem}
+.filters input,.filters select,.filters button{font:1rem system-ui;border:1px solid #618882;background:white;color:#132d53;padding:.6rem;border-radius:6px;display:block;width:100%;height:2.9rem;margin-top:.25rem}
+.filters button{width:auto;background:#115755;color:white;cursor:pointer;padding-inline:1rem}
+#matrix output{display:block;margin:1rem 0;font-weight:bold;font-size:.95rem}
+#matrix table{width:100%;border-collapse:collapse;font-size:.95rem;line-height:1.4}
+#matrix td,#matrix th{padding:.9rem;vertical-align:top}
+#matrix tbody th{background:transparent;color:#112643;width:19%}
+#matrix tbody tr:nth-child(odd){background:#f0f4ef}
+#matrix td:last-child{width:43%}
+#matrix td:last-child:before{content:none}
+#matrix .item{display:block;text-decoration:none;margin-bottom:.65rem}
+#matrix a:hover{text-decoration:underline}
+#matrix code{display:block;font-size:.78rem;color:#216259;font-weight:600}
+#matrix details{background:transparent;border:none;padding:0;margin-bottom:.7rem}
+#matrix summary{color:#115755;font-size:.86rem;padding:.25rem 0}
+#matrix .paper{margin:.35rem 0 .7rem;font-size:.88rem}
+#matrix .paper a:first-child{display:inline-block;margin-right:.5rem}
+#matrix .topic{display:inline}
+#matrix .topic code{display:inline;margin-right:.5rem}
+#matrix .empty{padding:1.2rem;background:#fff0c9;border-radius:.5rem}
+@media(max-width:800px){
+#matrix table,#matrix tbody,#matrix tbody th,#matrix td,#matrix tr{display:block;width:100%!important}
+#matrix thead{position:absolute;clip-path:inset(100%);width:1px;overflow:hidden}
+#matrix tbody tr{border:1px solid #c0d5ce;margin-bottom:1rem;border-radius:.7rem}
+#matrix tbody th{font-size:1.22rem;padding-bottom:0}
+#matrix td{border:none;padding:.45rem 1rem}
+#matrix td:before,#matrix td:last-child:before{content:attr(data-label);display:block;font-weight:bold;margin-bottom:.3rem}
+}
+@media print{#matrix .filters{display:none}}
+
+.medical{background:#def4ec;padding:.55rem;margin:.6rem 0;border-radius:.45rem;font-size:.88rem}.sources{overflow-wrap:anywhere}#matrix .bound{font-size:.88rem;color:#34455a;font-weight:400;display:block;overflow-wrap:anywhere}
+#matrix tbody th{width:25%}
+#matrix td:last-child{width:36%}
+.jump{display:flex;gap:.55rem;flex-wrap:wrap;margin:1.3rem 0}
+.jump a,.return{font-size:.9rem;font-weight:600}
+.jump a{background:#def4ec;color:#115755;padding:.4rem .7rem;border-radius:.45rem}
+.chapter{margin:2.8rem 0 1.2rem;padding:1rem 1.3rem;background:#112643;color:white;border-radius:.55rem}
+.entry{padding:.2rem 0 1.5rem;border-bottom:1px solid #b6d0ce}
+.entry h3{font: bold 1.6rem Georgia,serif;margin:1.1rem 0 .65rem}
+.entry .id{vertical-align:middle}
+.entry .limit{border-left:3px solid #d19731;padding-left:1rem}
+.entry p{margin:.65rem 0}
+.entry .trace{font-size:.9rem}
+@media(max-width:800px){#matrix tbody th,#matrix td:last-child{width:100%}}
